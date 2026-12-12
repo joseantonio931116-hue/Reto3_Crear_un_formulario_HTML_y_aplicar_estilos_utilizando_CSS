@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- Configuración de la página y enlace a la hoja de estilos CSS-->
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Registro de la persona Usuaria</title>
+    <link rel="stylesheet" href="estilos.css"/>
+
+</head>
+
+<body>
+    <!--Contenedor principal para centrar el formulario en la pantalla-->
+    <main class="contenedor-principal">
+
+        <!--Formulario de registro-->
+        <form class="formulario-registro" id="formRegistro" action="#" method="Post">
+
+            <!--Encabezado con el titulo-->
+            <div class = "encabezado">
+                <h1>Registro de la persona usuaria</h1>
+                <p>Ingresa tus datos</p>
+            </div>
+
+            <!--Agrupación de los campos del formulario-->
+            <div class="campos">
+
+                <!--Ingreso de nombre y apellido-->
+                <div class="campo-texto">
+                    <label for="nombre"> Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ejemplo: Jose Antonio" required />
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" placeholder="Ejemplo: Espinosa" required />
+                </div>
+
+                <!--Ingreso de correo electrónico y contraseña-->
+                <div class="campo-texto">
+                    <label for="correo-electronico"> Correo electrónico</label>
+                    <input type="email" id="correo-electronico" name="correo" placeholder="Ejemplo: 24008299@es.uveg.edu.mx" required/>
+                    <label for="contrasena"> Contraseña</label>
+                    <input type="password" id="contrasena" name="contrasena" required/>
+                </div>
+
+                <!--Área de texto para ingresar la descripción personal-->
+                <div class="area-texto">
+                    <label for="descripcion"> Descripción sobre ti.</label>
+                    <textarea id="descripcion" name="descripcion" rows="5" placeholder="Agrega una breve descripción sobre ti mismo."></textarea>
+                </div>
+
+                <!--Agrupación de las opciones de intereses con checkbox -->
+                <fieldset class="opciones">
+                    <legend>Intereses</legend>
+
+                    <!--Checkbox para Tecnología-->
+                    <label class="opcion" for="interes-tecnologia">
+                        <input type="checkbox" id="interes-tecnologia" name="intereses" value="Tecnología" />
+                        <span>Tecnología</span>
+                    </label>
+
+                    <!--Checkbox  para Arte-->
+                    <label class="opcion" for="interes-arte">
+                        <input type="checkbox" id="interes-arte" name="intereses" value="Arte" />
+                        <span>Arte</span>
+                    </label>
+
+                    <!--Checkbox para Deporte-->
+                    <label class="opcion" for="interes-deporte">
+                        <input type="checkbox" id="interes-deporte" name="intereses" value="Deporte" />
+                        <span>Deporte</span>
+                    </label>
+                </fieldset>
+
+                <!--Botón para enviar el formulario-->
+                <div class="accion">
+                    <button type="submit" class="boton-enviar" id="boton-registrarse"> Registrarse</button>
+                </div>
+                    
+            </div>
+        </form>
+</body>
+
+</html>
